@@ -1,0 +1,8 @@
+{
+  "commands_sha256": "529dad9a6ca82564eefee39fc94a4927cdb9a6ed844207ad3eab832fa919caa7",
+  "frame_sha256": "d5ebc03795312f58eea1a859c418777a0a8523a72f46b907ad6d67822480ed15",
+  "hosted_enrollment": "ntka+approved-device-v2",
+  "hosted_first_command": "identify_frontend",
+  "owner_sha256": "276a8bdfaf9cf0d11dd71147e77cfa0b83ffbd68fea0be24cce2d95ac8029922",
+  "subprotocol": "kraken.protobuf.v1"
+}
