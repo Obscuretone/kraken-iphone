@@ -6,6 +6,17 @@
 
 The SwiftUI app connects through a private HTTPS site. It does not connect directly to the owner’s invitation endpoint. You need a signed build for your phone, a trusted gateway and an OIDC issuer configured as described in [Gateway setup](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.2/linking/guides/GATEWAY.md). The app calls this login route **ntka**. There is no built-in service address.
 
+## Chat and approvals
+
+While a reply is in progress, tap **Steer** to change course or **Queue** to send a follow-up after it finishes. When a tool asks for permission, you can review the arguments before you decide.
+
+<p align="center">
+  <img src="docs/screenshots/iphone-chat.png" width="33%" alt="A release notes review in progress with a follow-up ready to steer the current turn or queue for later.">
+  <img src="docs/screenshots/iphone-approval.png" width="53%" alt="A calendar tool asks to create an event. You can allow it once, allow it for the session or decline.">
+</p>
+
+*SwiftUI previews of the iPhone app with sample data.*
+
 ## Build
 
 Use an iPhone running iOS 17 or later and Xcode with the iPhoneOS SDK. Both package resolutions pin SwiftProtobuf 1.43.0. The checked-in `protocol.lock.json` ties the app to the server’s command set, owner protocol and frame schema.
