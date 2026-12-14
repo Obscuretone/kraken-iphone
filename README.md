@@ -1,10 +1,10 @@
 # Kraken for iPhone
 
-**Developer alpha · v0.1.0-alpha.1 · Use at your own risk.** Use one test account, disposable data and a private network. Kraken can run commands and change files. Keep production systems and credentials out of this test.
+**Developer alpha · v0.1.0-alpha.2 · Use at your own risk.** Use one test account, disposable data and a private network. Kraken can run commands and change files. Keep production systems and credentials out of this test.
 
-[Owner and setup](https://github.com/Obscuretone/kraken-server/tree/v0.1.0-alpha.1) · [Mac app](https://github.com/Obscuretone/kraken-mac/tree/v0.1.0-alpha.1) · [Gateway and web](https://github.com/Obscuretone/kraken-relay/tree/v0.1.0-alpha.1) · [iPhone app](https://github.com/Obscuretone/kraken-iphone/tree/v0.1.0-alpha.1)
+[Owner and setup](https://github.com/Obscuretone/kraken-server/tree/v0.1.0-alpha.2) · [Mac app](https://github.com/Obscuretone/kraken-mac/tree/v0.1.0-alpha.2) · [Gateway and web](https://github.com/Obscuretone/kraken-relay/tree/v0.1.0-alpha.2) · [iPhone app](https://github.com/Obscuretone/kraken-iphone/tree/v0.1.0-alpha.2)
 
-The SwiftUI app connects through a private HTTPS site. It does not connect directly to the owner’s invitation endpoint. You need a signed build for your phone, a trusted gateway and an OIDC issuer configured as described in [Gateway setup](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.1/linking/guides/GATEWAY.md). The app calls this login route **ntka**. There is no built-in service address.
+The SwiftUI app connects through a private HTTPS site. It does not connect directly to the owner’s invitation endpoint. You need a signed build for your phone, a trusted gateway and an OIDC issuer configured as described in [Gateway setup](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.2/linking/guides/GATEWAY.md). The app calls this login route **ntka**. There is no built-in service address.
 
 ## Build
 
@@ -22,7 +22,7 @@ For your own phone, verify the unmodified four-source checkout first. Make a sep
 
 ## Pair this iPhone
 
-1. On a trusted computer, [join the gateway to the owner](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.1/linking/guides/START-HERE.md#5-pair-a-gateway-or-a-terminal-client) and [configure the private HTTPS site](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.1/linking/guides/GATEWAY.md).
+1. On a trusted computer, [join the gateway to the owner](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.2/linking/guides/START-HERE.md#5-pair-a-gateway-or-a-terminal-client) and [configure the private HTTPS site](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.2/linking/guides/GATEWAY.md).
 2. Enter the exact **Gateway address** on the phone. Choose **Sign in with ntka**, complete the issuer challenge and confirm **Connect this iPhone** for the request you started.
 3. When **Approve this iPhone** appears, compare the entire 32-character ID with the value you type on the gateway. Run these commands in the local kit directory there.
 
@@ -34,11 +34,11 @@ read -r ID
 unset ID
 ~~~
 
-Choose **Check again**. Verify the expected workspace. Enable **Turn On App Lock** in **Account**. If the phone goes missing, [disown the ID on every gateway](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.1/linking/guides/RECOVERY.md). Signing out alone leaves the device approved.
+Choose **Check again**. Verify the expected workspace. Enable **Turn On App Lock** in **Account**. If the phone goes missing, [disown the ID on every gateway](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.2/linking/guides/RECOVERY.md). Signing out alone leaves the device approved.
 
 ## Idle and wake check
 
-The foreground app renews its connection every five seconds without a chat action. A backgrounded phone disconnects and checks access again when you return. An expired account can require sign-in. The default edge ticket lasts four minutes. See [longer sessions](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.1/linking/guides/GATEWAY.md#idle-time-sleep-and-account-expiry) for a compatible issuer.
+The foreground app renews its connection every five seconds without a chat action. A backgrounded phone disconnects and checks access again when you return. An expired account can require sign-in. The default edge ticket lasts four minutes. See [longer sessions](https://github.com/Obscuretone/kraken-server/blob/v0.1.0-alpha.2/linking/guides/GATEWAY.md#idle-time-sleep-and-account-expiry) for a compatible issuer.
 
 Test just the timer policy without a phone or gateway.
 
